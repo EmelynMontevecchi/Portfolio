@@ -9,6 +9,8 @@
 
 const translations = {
     en: {
+        'page.title': 'Emelyn Montevechi | Data Analyst & BI Analyst',
+        'role': 'Data Analyst &amp; BI Analyst',
         'ui.top': 'Back to top',
         'ui.lang': 'Change language',
         'nav.about': 'About',
@@ -96,6 +98,8 @@ const translations = {
         'footer.rights': 'All rights reserved.'
     },
     es: {
+        'page.title': 'Emelyn Montevechi | Analista de Datos & BI',
+        'role': 'Analista de Datos &amp; BI',
         'ui.top': 'Volver arriba',
         'ui.lang': 'Cambiar idioma',
         'nav.about': 'Sobre mí',
@@ -176,7 +180,7 @@ const translations = {
         'cert.verify': 'Verificar',
         'cert.physical': 'Certificado Físico',
         'contact.title': 'Contacto',
-        'contact.text': 'Estoy disponible para oportunidades como Data Analyst y BI Analyst. Conversemos sobre cómo puedo aportar valor a tu empresa.',
+        'contact.text': 'Estoy disponible para oportunidades como Analista de Datos y Analista de BI. Conversemos sobre cómo puedo aportar valor a tu empresa.',
         'contact.email': 'Envíame un Correo',
         'contact.linkedin': 'Visita mi LinkedIn',
         'contact.whatsapp': 'Contáctame por WhatsApp',
@@ -221,6 +225,7 @@ function initI18n() {
         const key = el.dataset.i18nAria;
         if (!(key in pt)) pt[key] = el.getAttribute('aria-label');
     });
+    pt['page.title'] = document.title;
     translations.pt = pt;
 
     const switcher = document.querySelector('.lang-switcher');
@@ -242,6 +247,7 @@ function initI18n() {
             el.setAttribute('aria-label', t(el.dataset.i18nAria));
         });
 
+        document.title = t('page.title');
         document.documentElement.lang = HTML_LANG[lang];
         if (langCurrent) langCurrent.textContent = lang.toUpperCase();
         langOptions.forEach(opt => {
