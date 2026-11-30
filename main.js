@@ -9,6 +9,8 @@
 
 const translations = {
     en: {
+        'skill.spark': 'Distributed processing of large data volumes with Spark and Spark SQL.',
+        'skill.databricks': 'Notebooks, data processing and analysis in a cloud Lakehouse environment.',
         'cat.lang': 'Languages',
         'cert.english': 'English',
         'page.title': 'Emelyn Montevechi | Data Analyst & BI Analyst',
@@ -100,6 +102,8 @@ const translations = {
         'footer.rights': 'All rights reserved.'
     },
     es: {
+        'skill.spark': 'Procesamiento distribuido de grandes volúmenes de datos con Spark y Spark SQL.',
+        'skill.databricks': 'Notebooks, tratamiento y análisis de datos en un entorno Lakehouse en la nube.',
         'cat.lang': 'Idiomas',
         'cert.english': 'Inglés',
         'page.title': 'Emelyn Montevechi | Analista de Datos & BI',
