@@ -14,7 +14,7 @@
 <body>
 
     <!-- Botão Voltar ao Topo -->
-    <button id="scrollTopBtn" title="Voltar ao topo">
+    <button id="scrollTopBtn" title="Voltar ao topo" data-i18n-title="ui.top">
         <i class="fas fa-chevron-up"></i>
     </button>
 
@@ -25,16 +25,33 @@
                 <img src="images/logo.png" alt="Logo EM">
             </a>
             <ul class="nav-menu">
-                <li><a href="#about" class="nav-link">Sobre</a></li>
-                <li><a href="#education" class="nav-link">Formação</a></li>
-                <li><a href="#experience" class="nav-link">Experiência</a></li>
-                <li><a href="#skills" class="nav-link">Habilidades</a></li>
-                <li><a href="#projects" class="nav-link">Projetos</a></li>
-                <li><a href="#certifications" class="nav-link">Certificações</a></li>
-                <li><a href="#contact" class="nav-link">Contato</a></li>
+                <li><a href="#about" class="nav-link" data-i18n="nav.about">Sobre</a></li>
+                <li><a href="#education" class="nav-link" data-i18n="nav.education">Formação</a></li>
+                <li><a href="#experience" class="nav-link" data-i18n="nav.experience">Experiência</a></li>
+                <li><a href="#skills" class="nav-link" data-i18n="nav.skills">Habilidades</a></li>
+                <li><a href="#projects" class="nav-link" data-i18n="nav.projects">Projetos</a></li>
+                <li><a href="#certifications" class="nav-link" data-i18n="nav.certs">Certificações</a></li>
+                <li><a href="#contact" class="nav-link" data-i18n="nav.contact">Contato</a></li>
             </ul>
-            <div class="hamburger">
-                <span></span><span></span><span></span>
+
+            <div class="nav-actions">
+                <!-- Seletor de Idioma -->
+                <div class="lang-switcher">
+                    <button class="lang-btn" type="button" aria-haspopup="true" aria-expanded="false" aria-label="Mudar idioma" data-i18n-aria="ui.lang">
+                        <i class="fas fa-globe"></i>
+                        <span class="lang-current">PT</span>
+                        <i class="fas fa-chevron-down lang-arrow"></i>
+                    </button>
+                    <ul class="lang-menu" role="menu">
+                        <li><button type="button" class="lang-option" data-lang="pt" role="menuitem">Português <span class="lang-code">PT</span></button></li>
+                        <li><button type="button" class="lang-option" data-lang="en" role="menuitem">English <span class="lang-code">EN</span></button></li>
+                        <li><button type="button" class="lang-option" data-lang="es" role="menuitem">Español <span class="lang-code">ES</span></button></li>
+                    </ul>
+                </div>
+
+                <div class="hamburger">
+                    <span></span><span></span><span></span>
+                </div>
             </div>
         </div>
     </nav>
@@ -51,13 +68,13 @@
             </div>
             <h1 class="hero-title">Emelyn Montevechi</h1>
             <p class="hero-subtitle">Data Analyst & BI Analyst</p>
-            <p class="hero-description">
+            <p class="hero-description" data-i18n="hero.desc">
                 Transformando dados em insights estratégicos.<br>
                 Especialista em Power BI, Excel, SQL, Python.
             </p>
             <div class="hero-buttons">
-                <a href="#projects" class="btn btn-primary">Ver Projetos</a>
-                <a href="#contact" class="btn btn-secondary">Entrar em Contato</a>
+                <a href="#projects" class="btn btn-primary" data-i18n="hero.btnProjects">Ver Projetos</a>
+                <a href="#contact" class="btn btn-secondary" data-i18n="hero.btnContact">Entrar em Contato</a>
             </div>
         </div>
     </section>
@@ -66,35 +83,35 @@
     <section id="about" class="about">
         <div class="container">
             <div class="section-header">
-                <h2 class="section-title">Sobre Mim</h2>
+                <h2 class="section-title" data-i18n="about.title">Sobre Mim</h2>
             </div>
             <div class="about-content">
                 <div class="about-text">
-                    <p>
+                    <p data-i18n="about.p1">
                         Sou formada em Engenharia da Computação e, ao longo da minha trajetória, acabei me apaixonando pela área de dados.
                     </p>
-                    <p>
+                    <p data-i18n="about.p2">
                         Hoje atuo como <strong>Analyst</strong>, trabalhando principalmente com <strong>Power BI</strong>, <strong>SQL</strong>, <strong>Excel</strong> e <strong>Python</strong>, criando dashboards e análises que ajudam no dia a dia e na tomada de decisão.
                     </p>
-                    <p>
+                    <p data-i18n="about.p3">
                         Gosto de organizar informações, automatizar processos e transformar dados em algo mais claro e útil, facilitando o entendimento e apoiando decisões de forma prática.
                     </p>
                     <div class="about-stats">
                         <div class="stat">
                             <span class="stat-number" data-count="9">0</span>
-                            <span class="stat-label">Dashboards Criados</span>
+                            <span class="stat-label" data-i18n="stat.dash">Dashboards Criados</span>
                         </div>
                         <div class="stat">
                             <span class="stat-number" data-count="3">0</span>
-                            <span class="stat-label">Disponíveis no Portfólio</span>
+                            <span class="stat-label" data-i18n="stat.portfolio">Disponíveis no Portfólio</span>
                         </div>
                         <div class="stat">
                             <span class="stat-number" data-count="6">0</span>
-                            <span class="stat-label">Projetos Confidenciais</span>
+                            <span class="stat-label" data-i18n="stat.confidential">Projetos Confidenciais</span>
                         </div>
                         <div class="stat">
-                            <span class="stat-number" data-count="14">0</span>
-                            <span class="stat-label">Certificações</span>
+                            <span class="stat-number" data-count="15">0</span>
+                            <span class="stat-label" data-i18n="stat.certs">Certificações</span>
                         </div>
                     </div>
                 </div>
@@ -106,7 +123,7 @@
     <section id="education" class="education">
         <div class="container">
             <div class="section-header">
-                <h2 class="section-title">Formação</h2>
+                <h2 class="section-title" data-i18n="edu.title">Formação</h2>
             </div>
             <div class="education-grid">
                 <div class="education-card">
@@ -114,7 +131,7 @@
                         <i class="fas fa-graduation-cap"></i>
                     </div>
                     <div class="education-info">
-                        <h3>Engenharia da Computação</h3>
+                        <h3 data-i18n="edu.course">Engenharia da Computação</h3>
                         <p class="education-institution">Universidade Federal de Mato Grosso</p>
                         <span class="education-year">2022 — 2025</span>
                     </div>
@@ -127,61 +144,61 @@
     <section id="experience" class="experience">
         <div class="container">
             <div class="section-header">
-                <h2 class="section-title">Experiência Profissional</h2>
+                <h2 class="section-title" data-i18n="exp.title">Experiência Profissional</h2>
             </div>
 
             <div class="experience-grid">
 
                 <div class="experience-card">
                     <div class="exp-header">
-                        <h3 class="exp-job-title">Suporte Técnico</h3>
+                        <h3 class="exp-job-title" data-i18n="exp1.title">Suporte Técnico</h3>
                         <span class="exp-company">SINFRA-MT</span>
                     </div>
                     <span class="exp-date">2020 — 2022</span>
                     <ul>
-                        <li>Atendimento a usuários e suporte a sistemas corporativos</li>
-                        <li>Manutenção de infraestrutura, softwares e equipamentos</li>
-                        <li>Resolução de incidentes técnicos</li>
+                        <li data-i18n="exp1.i1">Atendimento a usuários e suporte a sistemas corporativos</li>
+                        <li data-i18n="exp1.i2">Manutenção de infraestrutura, softwares e equipamentos</li>
+                        <li data-i18n="exp1.i3">Resolução de incidentes técnicos</li>
                     </ul>
                 </div>
 
                 <div class="experience-card">
                     <div class="exp-header">
-                        <h3 class="exp-job-title">Assistência Técnica</h3>
+                        <h3 class="exp-job-title" data-i18n="exp2.title">Assistência Técnica</h3>
                         <span class="exp-company">YAKAO</span>
                     </div>
                     <span class="exp-date">2023 — 2023</span>
                     <ul>
-                        <li>Manutenção de hardware e instalação de sistemas</li>
-                        <li>Suporte técnico e padronização de ambientes</li>
+                        <li data-i18n="exp2.i1">Manutenção de hardware e instalação de sistemas</li>
+                        <li data-i18n="exp2.i2">Suporte técnico e padronização de ambientes</li>
                     </ul>
                 </div>
 
                 <div class="experience-card">
                     <div class="exp-header">
-                        <h3 class="exp-job-title">Análise de Dados</h3>
+                        <h3 class="exp-job-title" data-i18n="exp3.title">Análise de Dados</h3>
                         <span class="exp-company">SEFAZ-MT</span>
                     </div>
                     <span class="exp-date">2023 — 2026</span>
                     <ul>
-                        <li>Extração e tratamento de dados com SQL, Excel e Google Sheets</li>
-                        <li>Desenvolvimento de dashboards interativos no Power BI</li>
-                        <li>Criação de modelos de dados e medidas em DAX</li>
-                        <li>Apoio à tomada de decisão com análises visuais</li>
+                        <li data-i18n="exp3.i1">Extração e tratamento de dados com SQL, Excel e Google Sheets</li>
+                        <li data-i18n="exp3.i2">Desenvolvimento de dashboards interativos no Power BI</li>
+                        <li data-i18n="exp3.i3">Criação de modelos de dados e medidas em DAX</li>
+                        <li data-i18n="exp3.i4">Apoio à tomada de decisão com análises visuais</li>
                     </ul>
                 </div>
 
                 <div class="experience-card current">
                     <div class="exp-header">
-                        <h3 class="exp-job-title">Análise de Gestão</h3>
+                        <h3 class="exp-job-title" data-i18n="exp4.title">Análise de Gestão</h3>
                         <span class="exp-company">CARVALIMA</span>
                     </div>
-                    <span class="exp-date">2026 — ATUAL</span>
+                    <span class="exp-date">2026 — <span data-i18n="exp.current">ATUAL</span></span>
                     <ul>
-                        <li>Extração de dados do sistema SSW e tratamento no Excel utilizando Power Query</li>
-                        <li>Análise da relação entre comissões e faturamento</li>
-                        <li>Monitoramento de operações de transporte e CT-es</li>
-                        <li>Validação de valores de frete e otimização de processos</li>
+                        <li data-i18n="exp4.i1">Extração de dados do sistema SSW e tratamento no Excel utilizando Power Query</li>
+                        <li data-i18n="exp4.i2">Análise da relação entre comissões e faturamento</li>
+                        <li data-i18n="exp4.i3">Monitoramento de operações de transporte e CT-es</li>
+                        <li data-i18n="exp4.i4">Validação de valores de frete e otimização de processos</li>
                     </ul>
                 </div>
 
@@ -193,7 +210,7 @@
     <section id="skills" class="skills">
         <div class="container">
             <div class="section-header">
-                <h2 class="section-title">Minhas Habilidades</h2>
+                <h2 class="section-title" data-i18n="skills.title">Minhas Habilidades</h2>
             </div>
             <div class="skills-grid">
                 <div class="skill-card">
@@ -201,7 +218,7 @@
                         <i class="fas fa-chart-bar"></i>
                     </div>
                     <h3>Power BI</h3>
-                    <p>Modelagem de dados, DAX, Power BI Service, desenvolvimento de dashboards interativos e visualizações avançadas.</p>
+                    <p data-i18n="skill.pbi">Modelagem de dados, DAX, Power BI Service, desenvolvimento de dashboards interativos e visualizações avançadas.</p>
                     <div class="skill-level">
                         <div class="skill-bar" style="width: 95%"></div>
                     </div>
@@ -211,7 +228,7 @@
                         <i class="fas fa-database"></i>
                     </div>
                     <h3>SQL Server</h3>
-                    <p>Manipulação de grandes volumes de dados.</p>
+                    <p data-i18n="skill.sql">Manipulação de grandes volumes de dados.</p>
                     <div class="skill-level">
                         <div class="skill-bar" style="width: 90%"></div>
                     </div>
@@ -221,7 +238,7 @@
                         <i class="fab fa-microsoft"></i>
                     </div>
                     <h3>Azure</h3>
-                    <p>Fundamentos de cloud, serviços Azure e noções de infraestrutura.</p>
+                    <p data-i18n="skill.azure">Fundamentos de cloud, serviços Azure e noções de infraestrutura.</p>
                     <div class="skill-level">
                         <div class="skill-bar" style="width: 85%"></div>
                     </div>
@@ -231,7 +248,7 @@
                         <i class="fas fa-code"></i>
                     </div>
                     <h3>Python</h3>
-                    <p>Análise de dados e automação de processos.</p>
+                    <p data-i18n="skill.python">Análise de dados e automação de processos.</p>
                     <div class="skill-level">
                         <div class="skill-bar" style="width: 80%"></div>
                     </div>
@@ -240,8 +257,8 @@
                     <div class="skill-icon">
                         <i class="fas fa-table"></i>
                     </div>
-                    <h3>Excel Avançado</h3>
-                    <p>Power Query, tabelas dinâmicas, fórmulas (PROCV, SOMASES) e automação de relatórios para análise de dados.</p>
+                    <h3 data-i18n="skill.excel.t">Excel Avançado</h3>
+                    <p data-i18n="skill.excel">Power Query, tabelas dinâmicas, fórmulas (PROCV, SOMASES) e automação de relatórios para análise de dados.</p>
                     <div class="skill-level">
                         <div class="skill-bar" style="width: 95%"></div>
                     </div>
@@ -251,7 +268,7 @@
                         <i class="fab fa-google"></i>
                     </div>
                     <h3>Google Sheets & Apps Script</h3>
-                    <p>Planilhas avançadas, automação com Google Apps Script.</p>
+                    <p data-i18n="skill.sheets">Planilhas avançadas, automação com Google Apps Script.</p>
                     <div class="skill-level">
                         <div class="skill-bar" style="width: 88%"></div>
                     </div>
@@ -260,8 +277,8 @@
                     <div class="skill-icon">
                         <i class="fas fa-paint-brush"></i>
                     </div>
-                    <h3>UX Design para Dashboards</h3>
-                    <p>Usabilidade, comunicabilidade, hierarquia visual, design thinking aplicado a visualização de dados.</p>
+                    <h3 data-i18n="skill.ux.t">UX Design para Dashboards</h3>
+                    <p data-i18n="skill.ux">Usabilidade, comunicabilidade, hierarquia visual, design thinking aplicado a visualização de dados.</p>
                     <div class="skill-level">
                         <div class="skill-bar" style="width: 85%"></div>
                     </div>
@@ -270,7 +287,7 @@
                     <div class="skill-icon">
                         <i class="fas fa-tasks"></i>
                     </div>
-                    <h3>Metodologias Ágeis</h3>
+                    <h3 data-i18n="skill.agile.t">Metodologias Ágeis</h3>
                     <p>Agile Scrum e Kanban.</p>
                     <div class="skill-level">
                         <div class="skill-bar" style="width: 82%"></div>
@@ -284,7 +301,7 @@
     <section id="projects" class="projects">
         <div class="container">
             <div class="section-header">
-                <h2 class="section-title">Projetos</h2>
+                <h2 class="section-title" data-i18n="projects.title">Projetos</h2>
             </div>
 
             <div class="projects-grid">
@@ -293,19 +310,19 @@
                     <div class="project-image">
                         <img src="images/Dashboard_Venda-Metas.png" alt="Dashboard de Vendas">
                         <div class="project-overlay">
-                            <a href="https://app.powerbi.com/view?r=eyJrIjoiMWQ3YzNlYmItZTQ2MS00YmEzLTg1YTEtYWFiOTk1MjNiNmJjIiwidCI6IjUxM2I2NDEzLTJhMWQtNDQyYy05ZDg4LWIxYmNkY2IyNTgzZCJ9" target="_blank" class="project-link" title="Ver Dashboard">
+                            <a href="https://app.powerbi.com/view?r=eyJrIjoiMWQ3YzNlYmItZTQ2MS00YmEzLTg1YTEtYWFiOTk1MjNiNmJjIiwidCI6IjUxM2I2NDEzLTJhMWQtNDQyYy05ZDg4LWIxYmNkY2IyNTgzZCJ9" target="_blank" class="project-link" title="Ver Dashboard" data-i18n-title="proj.view">
                                 <i class="fas fa-external-link-alt"></i>
                             </a>
                         </div>
                     </div>
                     <div class="project-info">
                         <span class="project-tag">Power BI</span>
-                        <h3>Dashboard de Vendas e Metas</h3>
-                        <p>Análise comercial com foco em faturamento, volume de vendas e ranking por produto, incluindo acompanhamento de metas e percentual de atingimento por vendedor.</p>
+                        <h3 data-i18n="proj1.t">Dashboard de Vendas e Metas</h3>
+                        <p data-i18n="proj1.d">Análise comercial com foco em faturamento, volume de vendas e ranking por produto, incluindo acompanhamento de metas e percentual de atingimento por vendedor.</p>
                         <div class="project-tech">
                             <span>Power BI</span>
                             <span>DAX</span>
-                            <span>Modelagem</span>
+                            <span data-i18n="tech.modeling">Modelagem</span>
                             <span>Excel</span>
                         </div>
                     </div>
@@ -315,19 +332,19 @@
                     <div class="project-image">
                         <img src="images/Trafego_Pedagio.png" alt="Tráfego nas Praças de Pedágio">
                         <div class="project-overlay">
-                            <a href="https://app.powerbi.com/view?r=eyJrIjoiYWI3NDg3ZTEtNjAwNC00YTI3LThlYWYtOTg5YmMzOTZkMjhiIiwidCI6IjUxM2I2NDEzLTJhMWQtNDQyYy05ZDg4LWIxYmNkY2IyNTgzZCJ9" target="_blank" class="project-link" title="Ver Dashboard">
+                            <a href="https://app.powerbi.com/view?r=eyJrIjoiYWI3NDg3ZTEtNjAwNC00YTI3LThlYWYtOTg5YmMzOTZkMjhiIiwidCI6IjUxM2I2NDEzLTJhMWQtNDQyYy05ZDg4LWIxYmNkY2IyNTgzZCJ9" target="_blank" class="project-link" title="Ver Dashboard" data-i18n-title="proj.view">
                                 <i class="fas fa-external-link-alt"></i>
                             </a>
                         </div>
                     </div>
                     <div class="project-info">
                         <span class="project-tag">Power BI</span>
-                        <h3>Tráfego nas Praças de Pedágio</h3>
-                        <p>Dashboard de monitoramento do volume de tráfego nas praças de pedágio, com análise por tipo de veículo, forma de cobrança, sentido de fluxo e evolução diária e mensal do VMD.</p>
+                        <h3 data-i18n="proj2.t">Tráfego nas Praças de Pedágio</h3>
+                        <p data-i18n="proj2.d">Dashboard de monitoramento do volume de tráfego nas praças de pedágio, com análise por tipo de veículo, forma de cobrança, sentido de fluxo e evolução diária e mensal do VMD.</p>
                         <div class="project-tech">
                             <span>Power BI</span>
                             <span>DAX</span>
-                            <span>Modelagem</span>
+                            <span data-i18n="tech.modeling">Modelagem</span>
                             <span>Excel</span>
                         </div>
                     </div>
@@ -337,19 +354,19 @@
                     <div class="project-image">
                         <img src="images/Producao_Agro.png" alt="Produção Agrícola Global">
                         <div class="project-overlay">
-                            <a href="https://app.powerbi.com/view?r=eyJrIjoiN2Y3ZDQ4OWUtM2RjNS00OGUyLThkZDItYmVmOTFjYWIxOTZlIiwidCI6IjUxM2I2NDEzLTJhMWQtNDQyYy05ZDg4LWIxYmNkY2IyNTgzZCJ9" target="_blank" class="project-link" title="Ver Dashboard">
+                            <a href="https://app.powerbi.com/view?r=eyJrIjoiN2Y3ZDQ4OWUtM2RjNS00OGUyLThkZDItYmVmOTFjYWIxOTZlIiwidCI6IjUxM2I2NDEzLTJhMWQtNDQyYy05ZDg4LWIxYmNkY2IyNTgzZCJ9" target="_blank" class="project-link" title="Ver Dashboard" data-i18n-title="proj.view">
                                 <i class="fas fa-external-link-alt"></i>
                             </a>
                         </div>
                     </div>
                     <div class="project-info">
                         <span class="project-tag">Power BI</span>
-                        <h3>Dashboard Produção Agrícola Global</h3>
-                        <p>Dashboard FAO com KPIs, evolução histórica, distribuição por continente, top culturas e países produtores (1961–2024).</p>
+                        <h3 data-i18n="proj3.t">Dashboard Produção Agrícola Global</h3>
+                        <p data-i18n="proj3.d">Dashboard FAO com KPIs, evolução histórica, distribuição por continente, top culturas e países produtores (1961–2024).</p>
                         <div class="project-tech">
                             <span>Power BI</span>
                             <span>DAX</span>
-                            <span>Modelagem</span>
+                            <span data-i18n="tech.modeling">Modelagem</span>
                             <span>Excel</span>
                         </div>
                     </div>
@@ -359,15 +376,15 @@
                     <div class="project-image">
                         <img src="images/Hora_Rango.png" alt="Site de Receitas">
                         <div class="project-overlay">
-                            <a href="https://horadorango.netlify.app" target="_blank" class="project-link" title="Ver Site">
+                            <a href="https://horadorango.netlify.app" target="_blank" class="project-link" title="Ver Site" data-i18n-title="proj.viewSite">
                                 <i class="fas fa-external-link-alt"></i>
                             </a>
                         </div>
                     </div>
                     <div class="project-info">
                         <span class="project-tag">Website</span>
-                        <h3>Website de Receitas</h3>
-                        <p>O projeto Hora do Rango é um website desenvolvido com HTML, CSS e JavaScript durante meu curso de desenvolvimento web, focado no aprimoramento de habilidades em front-end e criação de interfaces interativas.</p>
+                        <h3 data-i18n="proj4.t">Website de Receitas</h3>
+                        <p data-i18n="proj4.d">O projeto Hora do Rango é um website desenvolvido com HTML, CSS e JavaScript durante meu curso de desenvolvimento web, focado no aprimoramento de habilidades em front-end e criação de interfaces interativas.</p>
                         <div class="project-tech">
                             <span>Html</span>
                             <span>CSS</span>
@@ -384,7 +401,7 @@
     <section id="certifications" class="certifications">
         <div class="container">
             <div class="section-header">
-                <h2 class="section-title">Certificações</h2>
+                <h2 class="section-title" data-i18n="certs.title">Certificações</h2>
             </div>
 
             <!-- 1. Business Intelligence (stack Microsoft/Power) -->
@@ -400,19 +417,19 @@
                         <p class="cert-name">Minicurso de Power BI</p>
                         <span class="cert-issuer">Xperiun</span>
                         <div class="cert-verify">
-                            <span class="cert-code">Código: WPI6DC2929HM0HKZUVW2</span>
-                            <a href="https://app.xperiun.com/certificado/wpi6dc2929hm0hkzuvw2" target="_blank" class="cert-link">Verificar <i class="fas fa-external-link-alt"></i></a>
+                            <span class="cert-code"><span data-i18n="cert.code">Código:</span> WPI6DC2929HM0HKZUVW2</span>
+                            <a href="https://app.xperiun.com/certificado/wpi6dc2929hm0hkzuvw2" target="_blank" class="cert-link"><span data-i18n="cert.verify">Verificar</span> <i class="fas fa-external-link-alt"></i></a>
                         </div>
                     </div>
 
                     <div class="cert-card">
                         <div class="cert-icon"><i class="fas fa-square-root-variable"></i></div>
-                        <h3>Linguagem DAX</h3>
+                        <h3 data-i18n="cert.dax">Linguagem DAX</h3>
                         <p class="cert-name">Linguagem DAX Essencial 2.0</p>
                         <span class="cert-issuer">Xperiun</span>
                         <div class="cert-verify">
-                            <span class="cert-code">Código: XP-F5B4DAD4AB03</span>
-                            <a href="https://app.xperiun.com/certificado/XP-F5B4DAD4AB03" target="_blank" class="cert-link">Verificar <i class="fas fa-external-link-alt"></i></a>
+                            <span class="cert-code"><span data-i18n="cert.code">Código:</span> XP-F5B4DAD4AB03</span>
+                            <a href="https://app.xperiun.com/certificado/XP-F5B4DAD4AB03" target="_blank" class="cert-link"><span data-i18n="cert.verify">Verificar</span> <i class="fas fa-external-link-alt"></i></a>
                         </div>
                     </div>
 
@@ -422,30 +439,30 @@
                         <p class="cert-name">Power Query Essencial 2.0</p>
                         <span class="cert-issuer">Xperiun</span>
                         <div class="cert-verify">
-                            <span class="cert-code">Código: NP93ZQ4JYWTDDYPUATNY</span>
-                            <a href="https://app.xperiun.com/certificado/NP93ZQ4JYWTDDYPUATNY" target="_blank" class="cert-link">Verificar <i class="fas fa-external-link-alt"></i></a>
+                            <span class="cert-code"><span data-i18n="cert.code">Código:</span> NP93ZQ4JYWTDDYPUATNY</span>
+                            <a href="https://app.xperiun.com/certificado/NP93ZQ4JYWTDDYPUATNY" target="_blank" class="cert-link"><span data-i18n="cert.verify">Verificar</span> <i class="fas fa-external-link-alt"></i></a>
                         </div>
                     </div>
-                    
+
                     <div class="cert-card">
                         <div class="cert-icon"><i class="fas fa-gears"></i></div>
                         <h3>Power Automate</h3>
                         <p class="cert-name">Power Automate Essencial</p>
                         <span class="cert-issuer">Xperiun</span>
                         <div class="cert-verify">
-                            <span class="cert-code">Código: XP-74AFA775038E</span>
-                            <a href="https://app.xperiun.com/certificado/XP-74AFA775038E" target="_blank" class="cert-link">Verificar <i class="fas fa-external-link-alt"></i></a>
+                            <span class="cert-code"><span data-i18n="cert.code">Código:</span> XP-74AFA775038E</span>
+                            <a href="https://app.xperiun.com/certificado/XP-74AFA775038E" target="_blank" class="cert-link"><span data-i18n="cert.verify">Verificar</span> <i class="fas fa-external-link-alt"></i></a>
                         </div>
                     </div>
 
                     <div class="cert-card">
                         <div class="cert-icon"><i class="fas fa-sitemap"></i></div>
-                        <h3>Modelagem de Dados</h3>
+                        <h3 data-i18n="cert.modeling">Modelagem de Dados</h3>
                         <p class="cert-name">Modelagem de Dados Essencial 2.0</p>
                         <span class="cert-issuer">Xperiun</span>
                         <div class="cert-verify">
-                            <span class="cert-code">Código: 82VBCRW9XDWDK533SWYL</span>
-                            <a href="https://app.xperiun.com/certificado/82VBCRW9XDWDK533SWYL" target="_blank" class="cert-link">Verificar <i class="fas fa-external-link-alt"></i></a>
+                            <span class="cert-code"><span data-i18n="cert.code">Código:</span> 82VBCRW9XDWDK533SWYL</span>
+                            <a href="https://app.xperiun.com/certificado/82VBCRW9XDWDK533SWYL" target="_blank" class="cert-link"><span data-i18n="cert.verify">Verificar</span> <i class="fas fa-external-link-alt"></i></a>
                         </div>
                     </div>
 
@@ -455,7 +472,7 @@
             <!-- 2. Dados & Análise -->
             <div class="cert-category">
                 <div class="cert-category-header">
-                    <h3>Dados &amp; Análise</h3>
+                    <h3 data-i18n="cat.data">Dados &amp; Análise</h3>
                 </div>
                 <div class="cert-grid">
 
@@ -465,52 +482,63 @@
                         <p class="cert-name">Minicurso de SQL</p>
                         <span class="cert-issuer">Xperiun</span>
                         <div class="cert-verify">
-                            <span class="cert-code">Código: ZQYWENG298JJZ4MEXO0K</span>
-                            <a href="https://app.xperiun.com/certificado/zqyweng298jjz4mexo0k" target="_blank" class="cert-link">Verificar <i class="fas fa-external-link-alt"></i></a>
+                            <span class="cert-code"><span data-i18n="cert.code">Código:</span> ZQYWENG298JJZ4MEXO0K</span>
+                            <a href="https://app.xperiun.com/certificado/zqyweng298jjz4mexo0k" target="_blank" class="cert-link"><span data-i18n="cert.verify">Verificar</span> <i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="cert-card">
+                        <div class="cert-icon"><i class="fas fa-fire"></i></div>
+                        <h3>Databricks</h3>
+                        <p class="cert-name">Databricks com Spark</p>
+                        <span class="cert-issuer">Xperiun</span>
+                        <div class="cert-verify">
+                            <span class="cert-code"><span data-i18n="cert.code">Código:</span> XP-980D882F01C8</span>
+                            <a href="https://app.xperiun.com/certificado/XP-980D882F01C8" target="_blank" class="cert-link"><span data-i18n="cert.verify">Verificar</span> <i class="fas fa-external-link-alt"></i></a>
                         </div>
                     </div>
 
                     <div class="cert-card">
                         <div class="cert-icon"><i class="fab fa-python"></i></div>
-                        <h3>Ciência de Dados com Python</h3>
+                        <h3 data-i18n="cert.ds">Ciência de Dados com Python</h3>
                         <p class="cert-name">Santander 2025 - Ciência de Dados com Python</p>
                         <span class="cert-issuer">DIO</span>
                         <div class="cert-verify">
-                            <span class="cert-code">Código: 9N7YSVAD</span>
-                            <a href="https://www.dio.me/certificate/9N7YSVAD/share" target="_blank" class="cert-link">Verificar <i class="fas fa-external-link-alt"></i></a>
+                            <span class="cert-code"><span data-i18n="cert.code">Código:</span> 9N7YSVAD</span>
+                            <a href="https://www.dio.me/certificate/9N7YSVAD/share" target="_blank" class="cert-link"><span data-i18n="cert.verify">Verificar</span> <i class="fas fa-external-link-alt"></i></a>
                         </div>
                     </div>
 
                     <div class="cert-card">
                         <div class="cert-icon"><i class="fas fa-magnifying-glass-chart"></i></div>
-                        <h3>Fundamentos de Análise de Dados</h3>
+                        <h3 data-i18n="cert.fund">Fundamentos de Análise de Dados</h3>
                         <p class="cert-name">Fundamentos de Análise de Dados</p>
                         <span class="cert-issuer">Xperiun</span>
                         <div class="cert-verify">
-                            <span class="cert-code">Código: PTRGCM078FS291N7SQ1M</span>
-                            <a href="https://app.xperiun.com/certificado/PTRGCM078FS291N7SQ1M" target="_blank" class="cert-link">Verificar <i class="fas fa-external-link-alt"></i></a>
+                            <span class="cert-code"><span data-i18n="cert.code">Código:</span> PTRGCM078FS291N7SQ1M</span>
+                            <a href="https://app.xperiun.com/certificado/PTRGCM078FS291N7SQ1M" target="_blank" class="cert-link"><span data-i18n="cert.verify">Verificar</span> <i class="fas fa-external-link-alt"></i></a>
                         </div>
                     </div>
 
                     <div class="cert-card">
                         <div class="cert-icon"><i class="fas fa-chart-column"></i></div>
-                        <h3>Análise de Dados</h3>
+                        <h3 data-i18n="cert.da">Análise de Dados</h3>
                         <p class="cert-name">Randstad - Análise de Dados</p>
                         <span class="cert-issuer">DIO</span>
                         <div class="cert-verify">
-                            <span class="cert-code">Código: VOQIVNEF</span>
-                            <a href="https://www.dio.me/certificate/VOQIVNEF/share" target="_blank" class="cert-link">Verificar <i class="fas fa-external-link-alt"></i></a>
+                            <span class="cert-code"><span data-i18n="cert.code">Código:</span> VOQIVNEF</span>
+                            <a href="https://www.dio.me/certificate/VOQIVNEF/share" target="_blank" class="cert-link"><span data-i18n="cert.verify">Verificar</span> <i class="fas fa-external-link-alt"></i></a>
                         </div>
                     </div>
 
                     <div class="cert-card">
                         <div class="cert-icon"><i class="fas fa-robot"></i></div>
-                        <h3>Inteligência Artificial</h3>
+                        <h3 data-i18n="cert.ai">Inteligência Artificial</h3>
                         <p class="cert-name">NLW IA</p>
                         <span class="cert-issuer">Rocketseat</span>
                         <div class="cert-verify">
-                            <span class="cert-code">Código: d1e3e24c-3ce5-4423-9150-ee8504896550</span>
-                            <a href="https://app.rocketseat.com.br/certificates/d1e3e24c-3ce5-4423-9150-ee8504896550" target="_blank" class="cert-link">Verificar <i class="fas fa-external-link-alt"></i></a>
+                            <span class="cert-code"><span data-i18n="cert.code">Código:</span> d1e3e24c-3ce5-4423-9150-ee8504896550</span>
+                            <a href="https://app.rocketseat.com.br/certificates/d1e3e24c-3ce5-4423-9150-ee8504896550" target="_blank" class="cert-link"><span data-i18n="cert.verify">Verificar</span> <i class="fas fa-external-link-alt"></i></a>
                         </div>
                     </div>
 
@@ -520,8 +548,8 @@
                         <p class="cert-name">Microsoft Azure Fundamentals</p>
                         <span class="cert-issuer">DIO</span>
                         <div class="cert-verify">
-                            <span class="cert-code">Código: PQHT7BU6</span>
-                            <a href="https://www.dio.me/certificate/PQHT7BU6/share" target="_blank" class="cert-link">Verificar <i class="fas fa-external-link-alt"></i></a>
+                            <span class="cert-code"><span data-i18n="cert.code">Código:</span> PQHT7BU6</span>
+                            <a href="https://www.dio.me/certificate/PQHT7BU6/share" target="_blank" class="cert-link"><span data-i18n="cert.verify">Verificar</span> <i class="fas fa-external-link-alt"></i></a>
                         </div>
                     </div>
 
@@ -531,7 +559,7 @@
             <!-- 3. Programação & Desenvolvimento -->
             <div class="cert-category">
                 <div class="cert-category-header">
-                    <h3>Programação &amp; Desenvolvimento</h3>
+                    <h3 data-i18n="cat.dev">Programação &amp; Desenvolvimento</h3>
                 </div>
                 <div class="cert-grid">
 
@@ -541,18 +569,18 @@
                         <p class="cert-name">NLW Pocket - Full-stack Intermediário</p>
                         <span class="cert-issuer">Rocketseat</span>
                         <div class="cert-verify">
-                            <span class="cert-code">Código: aa8f3b15-6c4d-451f-adef-1c96c6e9b209</span>
-                            <a href="https://app.rocketseat.com.br/certificates/aa8f3b15-6c4d-451f-adef-1c96c6e9b209" target="_blank" class="cert-link">Verificar <i class="fas fa-external-link-alt"></i></a>
+                            <span class="cert-code"><span data-i18n="cert.code">Código:</span> aa8f3b15-6c4d-451f-adef-1c96c6e9b209</span>
+                            <a href="https://app.rocketseat.com.br/certificates/aa8f3b15-6c4d-451f-adef-1c96c6e9b209" target="_blank" class="cert-link"><span data-i18n="cert.verify">Verificar</span> <i class="fas fa-external-link-alt"></i></a>
                         </div>
                     </div>
 
                     <div class="cert-card">
                         <div class="cert-icon"><i class="fas fa-globe"></i></div>
-                        <h3>Desenvolvimento Web</h3>
+                        <h3 data-i18n="cert.web">Desenvolvimento Web</h3>
                         <p class="cert-name">Desenvolvimento Web</p>
                         <span class="cert-issuer">Senac Brasil</span>
                         <div class="cert-verify">
-                            <span class="cert-code">Certificado Físico</span>
+                            <span class="cert-code" data-i18n="cert.physical">Certificado Físico</span>
                         </div>
                     </div>
 
@@ -562,17 +590,17 @@
             <!-- 4. Formação Técnica -->
             <div class="cert-category">
                 <div class="cert-category-header">
-                    <h3>Formação Técnica</h3>
+                    <h3 data-i18n="cat.tech">Formação Técnica</h3>
                 </div>
                 <div class="cert-grid">
 
                     <div class="cert-card">
                         <div class="cert-icon"><i class="fas fa-microchip"></i></div>
-                        <h3>Técnico de Hardware e Software</h3>
+                        <h3 data-i18n="cert.hw">Técnico de Hardware e Software</h3>
                         <p class="cert-name">Técnico de Manutenção de Hardware e Software</p>
                         <span class="cert-issuer">SENAI-MT</span>
                         <div class="cert-verify">
-                            <span class="cert-code">Certificado Físico</span>
+                            <span class="cert-code" data-i18n="cert.physical">Certificado Físico</span>
                         </div>
                     </div>
 
@@ -586,26 +614,26 @@
     <section id="contact" class="contact">
         <div class="container">
             <div class="section-header">
-                <h2 class="section-title">Contato</h2>
+                <h2 class="section-title" data-i18n="contact.title">Contato</h2>
             </div>
             <div class="contact-content">
                 <div class="contact-info">
-                    <p class="contact-text">
+                    <p class="contact-text" data-i18n="contact.text">
                         Estou disponível para oportunidades como Data Analyst e BI Analyst.
                         Vamos discutir como posso agregar valor à sua empresa.
                     </p>
                     <div class="contact-links">
                         <a href="mailto:emelynfagundes06@hotmail.com" class="contact-item">
                             <i class="fas fa-envelope"></i>
-                            <span>Envie um E-mail</span>
+                            <span data-i18n="contact.email">Envie um E-mail</span>
                         </a>
                         <a href="https://www.linkedin.com/in/emelyn-montevechi-fagundes-2a29a9166" target="_blank" class="contact-item">
                             <i class="fab fa-linkedin"></i>
-                            <span>Acesse o Linkedin</span>
+                            <span data-i18n="contact.linkedin">Acesse o Linkedin</span>
                         </a>
                         <a href="https://wa.me/5565999006358" target="_blank" class="contact-item">
                             <i class="fab fa-whatsapp"></i>
-                            <span>Entre em contato pelo Whatsapp</span>
+                            <span data-i18n="contact.whatsapp">Entre em contato pelo Whatsapp</span>
                         </a>
                     </div>
                 </div>
@@ -627,7 +655,7 @@
                     <a href="https://www.linkedin.com/in/emelyn-montevechi-fagundes-2a29a9166" target="_blank" aria-label="LinkedIn">
                         <i class="fab fa-linkedin"></i>
                     </a>
-                    <a href="https://wa.me/5565999006358" target="_blank" aria-label="GitHub">
+                    <a href="https://wa.me/5565999006358" target="_blank" aria-label="WhatsApp">
                         <i class="fab fa-whatsapp"></i>
                     </a>
                     <a href="mailto:emelynfagundes06@hotmail.com" aria-label="Email">
@@ -636,7 +664,7 @@
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2026 Emelyn Montevechi. Todos os direitos reservados.</p>
+                <p>&copy; 2026 Emelyn Montevechi. <span data-i18n="footer.rights">Todos os direitos reservados.</span></p>
             </div>
         </div>
     </footer>
