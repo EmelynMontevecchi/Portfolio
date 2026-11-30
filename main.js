@@ -9,6 +9,8 @@
 
 const translations = {
     en: {
+        'cat.lang': 'Languages',
+        'cert.english': 'English',
         'page.title': 'Emelyn Montevechi | Data Analyst & BI Analyst',
         'role': 'Data Analyst &amp; BI Analyst',
         'ui.top': 'Back to top',
@@ -98,6 +100,8 @@ const translations = {
         'footer.rights': 'All rights reserved.'
     },
     es: {
+        'cat.lang': 'Idiomas',
+        'cert.english': 'Inglés',
         'page.title': 'Emelyn Montevechi | Analista de Datos & BI',
         'role': 'Analista de Datos &amp; BI',
         'ui.top': 'Volver arriba',
